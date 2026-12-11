@@ -1,0 +1,300 @@
+/* Desk finds bio page. Tokens: design-system/desk-finds/MASTER.md (ink ramp, ember accent, 4px grid) */
+
+:root {
+  --bg: #f5f7fa;
+  --card: #ffffff;
+  --raised: #eceff4;
+  --text: #111827;
+  --text-2: #4b5565;
+  --text-3: #5f687a;
+  --line: rgb(17 24 39 / 0.08);
+  --leader: rgb(17 24 39 / 0.45);
+  --accent: #c2410c;
+  --on-accent: #ffffff;
+  --accent-hover: #a8380a;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.05);
+
+  --font: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0d14;
+    --card: #11141c;
+    --raised: #1a1e28;
+    --text: #eef0f5;
+    --text-2: #a3a9b8;
+    --text-3: #858c9e;
+    --line: rgb(238 240 245 / 0.08);
+    --leader: rgb(238 240 245 / 0.4);
+    --accent: #fb923c;
+    --on-accent: #0b0d14;
+    --accent-hover: #fdba74;
+    --shadow: none;
+    color-scheme: dark;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 16px/1.5 var(--font);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.page {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 32px 16px 48px;
+  padding-left: max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
+}
+
+/* Profile */
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--raised);
+  box-shadow: inset 0 0 0 1px var(--line);
+  object-fit: cover;
+}
+
+.profile--large { flex-direction: column; align-items: flex-start; gap: 12px; }
+.profile--large .avatar { width: 72px; height: 72px; }
+
+.handle { margin: 0; font-size: 16px; font-weight: 500; }
+.bio { margin: 4px 0 0; font-size: 15px; color: var(--text-2); }
+
+h1 {
+  margin: 24px 0 0;
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 500;
+  text-wrap: balance;
+}
+
+/* Sheet card */
+
+.sheet {
+  margin-top: 24px;
+  padding: 16px;
+  background: var(--card);
+  border-radius: 16px;
+  box-shadow: var(--shadow), inset 0 0 0 1px var(--line);
+}
+
+.sheet-preview {
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px var(--line);
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-2);
+  overflow: hidden;
+}
+
+.sheet-row {
+  display: grid;
+  grid-template-columns: 1fr 96px;
+  gap: 12px;
+  padding: 6px 12px;
+}
+
+.sheet-row + .sheet-row { border-top: 1px solid var(--line); }
+.sheet-row span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sheet-row span:last-child {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  padding-left: 12px;
+  border-left: 1px solid var(--line);
+}
+
+.sheet-head { background: var(--raised); color: var(--text-3); }
+.sheet-head span:last-child { font-family: var(--font); }
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  margin-top: 12px;
+  padding: 0 20px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 150ms var(--ease), transform 150ms var(--ease);
+}
+
+.btn:hover { background: var(--accent-hover); }
+.btn:active { transform: scale(0.98); }
+
+.sheet-meta {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-3);
+  text-align: center;
+}
+
+/* Find lists */
+
+.group { margin-top: 32px; }
+
+h2 {
+  margin: 0 0 8px;
+  padding: 0 4px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-2);
+}
+
+.finds, .links {
+  list-style: none;
+  margin: 0;
+  padding: 4px;
+  background: var(--card);
+  border-radius: 16px;
+  box-shadow: var(--shadow), inset 0 0 0 1px var(--line);
+}
+
+.finds li + li, .links li + li { border-top: 1px solid var(--line); }
+
+.find {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 72px;
+  padding: 8px;
+  border-radius: 12px;
+  transition: background-color 150ms var(--ease);
+}
+
+.find:hover, .link:hover { background: var(--raised); }
+
+.find-photo {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  background: var(--raised);
+  object-fit: cover;
+}
+
+.find-text { flex: 1; min-width: 0; }
+
+.find-name {
+  display: block;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 500;
+}
+
+/* Price slip line: subtitle, dotted leader, price. Prices line up in one column at the bottom right */
+.find-slip {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.find-sub {
+  flex: 0 1 auto;
+  max-width: 60%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-3);
+}
+
+/* Signature: a dotted leader between details and price, like a parcel price slip */
+.leader {
+  flex: 1 1 16px;
+  min-width: 16px;
+  height: 2px;
+  margin-bottom: 4px;
+  background: radial-gradient(circle, var(--leader) 1px, transparent 1.25px) 0 50% / 5px 2px repeat-x;
+}
+
+.find-price {
+  flex: none;
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Social links */
+
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  padding: 0 12px;
+  border-radius: 12px;
+  font-size: 15px;
+  transition: background-color 150ms var(--ease);
+}
+
+.link small { margin-left: 8px; font-size: 13px; color: var(--text-3); }
+
+.icon {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.link .icon { color: var(--text-3); }
+
+footer {
+  margin-top: 32px;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-3);
+  text-align: center;
+}
+
+/* One entrance: a short fade and rise */
+@media (prefers-reduced-motion: no-preference) {
+  .page { animation: enter 400ms var(--ease) both; }
+  @keyframes enter {
+    from { opacity: 0; transform: translateY(8px); }
+  }
+}
