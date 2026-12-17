@@ -34,7 +34,7 @@
     "id": "apple-magic-keyboard-3rd-2nd-gen",
     "name": "Apple Magic Keyboard (3rd / 2nd Gen)",
     "subtitle": "Touch ID · iMac M1 / iPad Bluetooth · Guang Zhou Xin Yan Ke Ji",
-    "aud": 153.56,
+    "aud": 154.88,
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.DcSZ9C",
     "photo": "img/apple-magic-keyboard-3rd-2nd-gen-1NYSlh.webp"
@@ -78,5 +78,55 @@
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.acSZfG",
     "photo": "img/ic-32-6k-60hz-ips-monitor-x326k-1gl9T0.webp"
+  },
+  {
+    "key": "keyboards",
+    "id": "leobog-hi75c-pro",
+    "name": "Leobog Hi75C Pro",
+    "subtitle": "Tri-mode aluminium kit · Prebuilt A$56.76 · Kit needs 81 switches",
+    "aud": 29.48,
+    "from": true,
+    "url": "https://intl.taobao.com/sk/_b.tcTyCW",
+    "photo": "img/leobog-hi75c-pro-1LRP8B.webp"
+  },
+  {
+    "key": "keyboards",
+    "id": "cow-ranch-moa-keycaps",
+    "name": "Cow Ranch MOA Keycaps",
+    "subtitle": "PBT dye-sub · 60–108 keys · Pairs with Leobog Hi75C",
+    "aud": 16.86,
+    "from": false,
+    "url": "https://intl.taobao.com/sk/_b.kcTyCH",
+    "photo": "img/cow-ranch-moa-keycaps-1gRMDa.webp"
+  },
+  {
+    "key": "keyboards",
+    "id": "zuoya-gmk67",
+    "name": "ZUOYA GMK67",
+    "subtitle": "Tri-mode gasket kit · Knob · With switches A$64.69 (no keycaps)",
+    "aud": 57.59,
+    "from": true,
+    "url": "https://intl.taobao.com/sk/_b.NcTyzC",
+    "photo": "img/zuoya-gmk67-1P1bIG.webp"
+  },
+  {
+    "key": "keyboards",
+    "id": "matcha-xda-keycaps",
+    "name": "Matcha XDA Keycaps",
+    "subtitle": "124-key PBT dye-sub · Fits 67 / 68 / 75 / 84 layouts",
+    "aud": 11.59,
+    "from": false,
+    "url": "https://intl.taobao.com/sk/_b.ecTyto",
+    "photo": "img/matcha-xda-keycaps-1vWNxl.webp"
+  },
+  {
+    "key": "keyboards",
+    "id": "vertex-v1-linear-switches",
+    "name": "Vertex V1 Linear Switches",
+    "subtitle": "62g · 5-pin · 70 pcs A$31.45 / 90 pcs A$40.24",
+    "aud": 31.45,
+    "from": true,
+    "url": "https://intl.taobao.com/sk/_b.dcTzmo",
+    "photo": "img/vertex-v1-linear-switches-1rWrCw.webp"
   }
 ]
