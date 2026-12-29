@@ -40,7 +40,7 @@
     "id": "apple-magic-keyboard-3rd-2nd-gen",
     "name": "Apple Magic Keyboard (3rd / 2nd Gen)",
     "subtitle": "Touch ID · iMac M1 / iPad Bluetooth · Guang Zhou Xin Yan Ke Ji",
-    "aud": 152.14,
+    "aud": 152.09,
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.DcSZ9C",
     "laptop_url": "https://item.taobao.com/item.htm?id=677671569749",
@@ -148,7 +148,7 @@
     "id": "vertex-v1-linear-switches",
     "name": "Vertex V1 Linear Switches",
     "subtitle": "62g · 5-pin · 70 pcs A$28.67 / 90 pcs A$36.86",
-    "aud": 28.7,
+    "aud": 28.69,
     "from": true,
     "url": "https://intl.taobao.com/sk/_b.dcTzmo",
     "laptop_url": "https://item.taobao.com/item.htm?id=782870848575",
@@ -157,14 +157,14 @@
   },
   {
     "key": "mice",
-    "id": "logitech-mx-master-3s",
-    "name": "Logitech MX Master 3S",
+    "id": "logitech-mx-master-3s-black",
+    "name": "Logitech MX Master 3S (Black)",
     "subtitle": "Wireless · Listing is titled MX Master 4, so choose the 3S option",
-    "aud": 77.21,
+    "aud": 77.19,
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.mcW4xZ",
     "laptop_url": "https://item.taobao.com/item.htm?id=982309042664&skuId=6327627914065",
     "item_number": "982309042664",
-    "photo": null
+    "photo": "img/logitech-mx-master-3s-black-e59957.webp"
   }
 ]
