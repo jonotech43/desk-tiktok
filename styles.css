@@ -265,6 +265,8 @@ h2 {
   object-fit: cover;
 }
 
+.find-photo--none { display: grid; place-items: center; color: var(--text-3); }
+
 .find-text { flex: 1; min-width: 0; }
 
 .find-name {
@@ -333,6 +335,11 @@ h2 {
 }
 
 .versions a:hover { background: var(--raised); }
+
+/* Always-visible warning under an item */
+
+.note { margin: 0; padding: 0 8px 12px 76px; font-size: 14px; line-height: 20px; color: var(--text-2); }
+.note b { font-weight: 500; color: var(--text); }
 
 /* Buying guide under an item */
 
