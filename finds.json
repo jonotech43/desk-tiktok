@@ -7,6 +7,8 @@
     "aud": 6.29,
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.XcSZoE",
+    "laptop_url": "https://detail.tmall.com/item.htm?id=912496300273&skuId=5941647342304",
+    "item_number": "912496300273",
     "photo": "img/afooyo-vertical-laptop-stand-gray-1NoDbX.webp"
   },
   {
@@ -17,6 +19,8 @@
     "aud": 34.01,
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.3cS6Z3",
+    "laptop_url": "https://detail.tmall.com/item.htm?id=842419061309&skuId=5781442534556",
+    "item_number": "842419061309",
     "photo": "img/snow-mountain-vertical-laptop-stand-1Mlw06.webp"
   },
   {
@@ -27,6 +31,8 @@
     "aud": 17.02,
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.0cS6k2",
+    "laptop_url": "https://detail.tmall.com/item.htm?id=928901860060&skuId=5976939658637",
+    "item_number": "928901860060",
     "photo": "img/adjustable-laptop-monitor-riser-1bgIXP.webp"
   },
   {
@@ -34,9 +40,11 @@
     "id": "apple-magic-keyboard-3rd-2nd-gen",
     "name": "Apple Magic Keyboard (3rd / 2nd Gen)",
     "subtitle": "Touch ID · iMac M1 / iPad Bluetooth · Guang Zhou Xin Yan Ke Ji",
-    "aud": 154.88,
+    "aud": 152.0,
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.DcSZ9C",
+    "laptop_url": "https://item.taobao.com/item.htm?id=677671569749",
+    "item_number": "677671569749",
     "photo": "img/apple-magic-keyboard-3rd-2nd-gen-1NYSlh.webp"
   },
   {
@@ -47,6 +55,8 @@
     "aud": 153.64,
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.McSZPB",
+    "laptop_url": "https://item.taobao.com/item.htm?id=664148077096",
+    "item_number": "664148077096",
     "photo": "img/apple-magic-trackpad-3-4-4th-gen-usb-c-186rcw.webp"
   },
   {
@@ -57,6 +67,8 @@
     "aud": 22.98,
     "from": true,
     "url": "https://intl.taobao.com/sk/_b.zcSZPF",
+    "laptop_url": "https://item.taobao.com/item.htm?id=694226525089&skuId=5099127754744",
+    "item_number": "694226525089",
     "photo": "img/apple-magic-mouse-2-3-1y92XX.webp"
   },
   {
@@ -67,6 +79,8 @@
     "aud": 173.95,
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.gcSZfA",
+    "laptop_url": "https://item.taobao.com/item.htm?id=854356715247&skuId=6130882432164",
+    "item_number": "854356715247",
     "photo": "img/angxun-27-4k-144hz-dual-mode-monitor-1Y0a-a.webp"
   },
   {
@@ -77,6 +91,8 @@
     "aud": 727.37,
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.acSZfG",
+    "laptop_url": "https://item.taobao.com/item.htm?id=1002510159153&skuId=6238415299363",
+    "item_number": "1002510159153",
     "photo": "img/ic-32-6k-60hz-ips-monitor-x326k-1gl9T0.webp"
   },
   {
@@ -87,6 +103,8 @@
     "aud": 29.48,
     "from": true,
     "url": "https://intl.taobao.com/sk/_b.tcTyCW",
+    "laptop_url": "https://detail.tmall.com/item.htm?id=1027899603427&skuId=6054662265297",
+    "item_number": "1027899603427",
     "photo": "img/leobog-hi75c-pro-1LRP8B.webp"
   },
   {
@@ -97,6 +115,8 @@
     "aud": 16.86,
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.kcTyCH",
+    "laptop_url": "https://item.taobao.com/item.htm?id=969315659233&skuId=5920056885773",
+    "item_number": "969315659233",
     "photo": "img/cow-ranch-moa-keycaps-1gRMDa.webp"
   },
   {
@@ -107,6 +127,8 @@
     "aud": 57.59,
     "from": true,
     "url": "https://intl.taobao.com/sk/_b.NcTyzC",
+    "laptop_url": "https://item.taobao.com/item.htm?id=693842351237&skuId=4920360745000",
+    "item_number": "693842351237",
     "photo": "img/zuoya-gmk67-1P1bIG.webp"
   },
   {
@@ -117,16 +139,20 @@
     "aud": 11.59,
     "from": false,
     "url": "https://intl.taobao.com/sk/_b.ecTyto",
+    "laptop_url": "https://item.taobao.com/item.htm?id=677780616138&skuId=4891329308398",
+    "item_number": "677780616138",
     "photo": "img/matcha-xda-keycaps-1vWNxl.webp"
   },
   {
     "key": "keyboards",
     "id": "vertex-v1-linear-switches",
     "name": "Vertex V1 Linear Switches",
-    "subtitle": "62g · 5-pin · 70 pcs A$31.45 / 90 pcs A$40.24",
-    "aud": 31.45,
+    "subtitle": "62g · 5-pin · 70 pcs A$28.67 / 90 pcs A$36.86",
+    "aud": 28.67,
     "from": true,
     "url": "https://intl.taobao.com/sk/_b.dcTzmo",
+    "laptop_url": "https://item.taobao.com/item.htm?id=782870848575",
+    "item_number": "782870848575",
     "photo": "img/vertex-v1-linear-switches-1rWrCw.webp"
   }
 ]

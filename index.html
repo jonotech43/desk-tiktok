@@ -16,6 +16,8 @@
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-sheet" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M3 15h18M9 9v12M15 9v12"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><rect width="16" height="11" x="4" y="5" rx="2"/><path d="M2 20h20"/></symbol>
     <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></symbol>
   </svg>
 
@@ -37,24 +39,87 @@
       <p class="sheet-meta">39 items · prices in AUD · updated 18 Dec 2026</p>
     </section>
 
+    <!-- Shown by the script at the bottom. Without JavaScript the links stay on phone -->
+    <fieldset class="device" id="device" hidden>
+      <legend>Open item links on</legend>
+      <div class="device-options">
+        <label><input type="radio" name="device" value="phone" autocomplete="off" checked><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Phone</label>
+        <label><input type="radio" name="device" value="laptop" autocomplete="off"><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg>Laptop</label>
+      </div>
+      <p class="device-hint" id="device-hint" aria-live="polite"></p>
+    </fieldset>
+
     <section class="group" aria-labelledby="h-stands">
       <h2 id="h-stands">Laptop stands</h2>
-      <ul class="finds"><li><a class="find" href="https://intl.taobao.com/sk/_b.XcSZoE" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/afooyo-vertical-laptop-stand-gray"><img class="find-photo" src="img/afooyo-vertical-laptop-stand-gray-1NoDbX.webp" width="56" height="56" alt="" decoding="async"><span class="find-text"><span class="find-name">AFOOYO Vertical Laptop Stand (Gray)</span><span class="find-slip"><span class="find-sub">150 × 110 × 93 mm · He Mu Xi Flagship Store</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$6.29</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.3cS6Z3" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/snow-mountain-vertical-laptop-stand"><img class="find-photo" src="img/snow-mountain-vertical-laptop-stand-1Mlw06.webp" width="56" height="56" alt="" decoding="async"><span class="find-text"><span class="find-name">Snow Mountain Vertical Laptop Stand</span><span class="find-slip"><span class="find-sub">MacBook / Tablet / iPad Mini · Adjustable base</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$34.01</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.0cS6k2" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/adjustable-laptop-monitor-riser"><img class="find-photo" src="img/adjustable-laptop-monitor-riser-1bgIXP.webp" width="56" height="56" alt="" decoding="async"><span class="find-text"><span class="find-name">Adjustable Laptop &amp; Monitor Riser</span><span class="find-slip"><span class="find-sub">Keyboard storage rack · Heightening desk stand</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$17.02</span></span></span></a></li></ul>
+      <ul class="finds"><li><a class="find" href="https://intl.taobao.com/sk/_b.XcSZoE" data-laptop="https://detail.tmall.com/item.htm?id=912496300273&amp;skuId=5941647342304" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/afooyo-vertical-laptop-stand-gray"><img class="find-photo" src="img/afooyo-vertical-laptop-stand-gray-1NoDbX.webp" width="56" height="56" alt="" decoding="async"><span class="find-text"><span class="find-name">AFOOYO Vertical Laptop Stand (Gray)</span><span class="find-slip"><span class="find-sub">150 × 110 × 93 mm · He Mu Xi Flagship Store</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$6.29</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.3cS6Z3" data-laptop="https://detail.tmall.com/item.htm?id=842419061309&amp;skuId=5781442534556" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/snow-mountain-vertical-laptop-stand"><img class="find-photo" src="img/snow-mountain-vertical-laptop-stand-1Mlw06.webp" width="56" height="56" alt="" decoding="async"><span class="find-text"><span class="find-name">Snow Mountain Vertical Laptop Stand</span><span class="find-slip"><span class="find-sub">MacBook / Tablet / iPad Mini · Adjustable base</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$34.01</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.0cS6k2" data-laptop="https://detail.tmall.com/item.htm?id=928901860060&amp;skuId=5976939658637" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/adjustable-laptop-monitor-riser"><img class="find-photo" src="img/adjustable-laptop-monitor-riser-1bgIXP.webp" width="56" height="56" alt="" decoding="async"><span class="find-text"><span class="find-name">Adjustable Laptop &amp; Monitor Riser</span><span class="find-slip"><span class="find-sub">Keyboard storage rack · Heightening desk stand</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$17.02</span></span></span></a></li></ul>
     </section>
 
     <section class="group" aria-labelledby="h-apple">
       <h2 id="h-apple">Apple accessories</h2>
-      <ul class="finds"><li><a class="find" href="https://intl.taobao.com/sk/_b.DcSZ9C" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/apple-magic-keyboard-3rd-2nd-gen"><img class="find-photo" src="img/apple-magic-keyboard-3rd-2nd-gen-1NYSlh.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Apple Magic Keyboard (3rd / 2nd Gen)</span><span class="find-slip"><span class="find-sub">Touch ID · iMac M1 / iPad Bluetooth · Guang Zhou Xin Yan Ke Ji</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$154.88</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.McSZPB" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/apple-magic-trackpad-3-4-4th-gen-usb-c"><img class="find-photo" src="img/apple-magic-trackpad-3-4-4th-gen-usb-c-186rcw.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Apple Magic Trackpad 3 / 4 (4th Gen USB-C)</span><span class="find-slip"><span class="find-sub">M1 Disassembled colors · Wireless Bluetooth</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$153.64</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.zcSZPF" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/apple-magic-mouse-2-3"><img class="find-photo" src="img/apple-magic-mouse-2-3-1y92XX.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Apple Magic Mouse 2 / 3</span><span class="find-slip"><span class="find-sub">Silver White / Space Gray · Wireless Touch</span><span class="leader" aria-hidden="true"></span><span class="find-price">from A$22.98</span></span></span></a></li></ul>
+      <ul class="finds"><li><a class="find" href="https://intl.taobao.com/sk/_b.DcSZ9C" data-laptop="https://item.taobao.com/item.htm?id=677671569749" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/apple-magic-keyboard-3rd-2nd-gen"><img class="find-photo" src="img/apple-magic-keyboard-3rd-2nd-gen-1NYSlh.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Apple Magic Keyboard (3rd / 2nd Gen)</span><span class="find-slip"><span class="find-sub">Touch ID · iMac M1 / iPad Bluetooth · Guang Zhou Xin Yan Ke Ji</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$152.00</span></span></span></a><details class="guide">
+  <summary>How to choose Touch ID and your colour</summary>
+  <p><b>Touch ID:</b> pick an option that says <span class="zh" lang="zh-CN">ID指纹</span>. Skip the one that says <span class="zh" lang="zh-CN">ID指纹功能坏</span>, because its Touch ID is broken. Touch ID only works with M1 or newer Macs</p>
+  <ul class="picks">
+    <li><b>Compact, colour</b> Like new, no box. Blue, green, orange, yellow or pink. The listed price is for this one<span class="zh" lang="zh-CN">4代C口带ID指纹 99新国标版 彩色短键盘</span></li>
+    <li><b>Compact, white</b> New, sealed, cable included<span class="zh" lang="zh-CN">4代C口带ID指纹 盒装全新未拆封国标版 白色短键盘 内含USB-C充电线</span></li>
+    <li><b>Full size, white</b> New, sealed, cable included<span class="zh" lang="zh-CN">4代C口带ID指纹 盒装全新未拆封 白色长款键盘 内含USB-C充电线</span></li>
+    <li><b>Full size, black</b> New, sealed, cable included<span class="zh" lang="zh-CN">4代C口带ID指纹 盒装全新未拆封 黑色长款键盘 内含USB-C充电线</span></li>
+    <li><b>Full size, colour</b> Like new, no box. Blue, green, orange, yellow, purple or pink<span class="zh" lang="zh-CN">4代C口带ID指纹 99新国标版 彩色长款键盘</span></li>
+  </ul>
+  <p>These are all USB-C. The price changes with the option you pick</p>
+  <p><b>Colour:</b> the colour options don’t let you choose which colour, so message the seller before you pay</p>
+  <div class="ask">
+    <label>Colour you want
+      <select>
+        <option value="蓝色">Blue</option>
+        <option value="绿色">Green</option>
+        <option value="橙色">Orange</option>
+        <option value="黄色">Yellow</option>
+        <option value="紫色">Purple (full size only)</option>
+        <option value="粉色">Pink</option>
+      </select>
+    </label>
+    <p class="ask-message" lang="zh-CN">你好，我想买带ID指纹的妙控键盘，要<span class="ask-word">蓝色</span>的，请问有货吗？</p>
+    <p class="ask-meaning">“Hi, I’d like the Magic Keyboard with Touch ID in <span class="ask-english">blue</span>. Is it in stock?”</p>
+    <button type="button">Copy message</button>
+  </div>
+</details>
+</li><li><a class="find" href="https://intl.taobao.com/sk/_b.McSZPB" data-laptop="https://item.taobao.com/item.htm?id=664148077096" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/apple-magic-trackpad-3-4-4th-gen-usb-c"><img class="find-photo" src="img/apple-magic-trackpad-3-4-4th-gen-usb-c-186rcw.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Apple Magic Trackpad 3 / 4 (4th Gen USB-C)</span><span class="find-slip"><span class="find-sub">M1 Disassembled colors · Wireless Bluetooth</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$153.64</span></span></span></a><details class="guide">
+  <summary>How to choose your colour</summary>
+  <p>Pick this option for the 4th gen USB-C trackpad in colour. It’s new, but the box has been opened. The listed price is for this one</p>
+  <p class="zh" lang="zh-CN">4代C口 拆包全新 妙控板(有蓝/绿/黄/橙/粉/紫/色</p>
+  <p><b>Colour:</b> this option covers every colour, so message the seller before you pay</p>
+  <div class="ask">
+    <label>Colour you want
+      <select>
+        <option value="蓝色">Blue</option>
+        <option value="绿色">Green</option>
+        <option value="橙色">Orange</option>
+        <option value="黄色">Yellow</option>
+        <option value="紫色">Purple</option>
+        <option value="粉色">Pink</option>
+      </select>
+    </label>
+    <p class="ask-message" lang="zh-CN">你好，我想买4代C口的妙控板，要<span class="ask-word">蓝色</span>的，请问有货吗？</p>
+    <p class="ask-meaning">“Hi, I’d like the 4th gen USB-C Magic Trackpad in <span class="ask-english">blue</span>. Is it in stock?”</p>
+    <button type="button">Copy message</button>
+  </div>
+</details>
+</li><li><a class="find" href="https://intl.taobao.com/sk/_b.zcSZPF" data-laptop="https://item.taobao.com/item.htm?id=694226525089&amp;skuId=5099127754744" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/apple-magic-mouse-2-3"><img class="find-photo" src="img/apple-magic-mouse-2-3-1y92XX.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Apple Magic Mouse 2 / 3</span><span class="find-slip"><span class="find-sub">Silver White / Space Gray · Wireless Touch</span><span class="leader" aria-hidden="true"></span><span class="find-price">from A$22.98</span></span></span></a></li></ul>
     </section>
 
     <section class="group" aria-labelledby="h-monitors">
       <h2 id="h-monitors">Monitors</h2>
-      <ul class="finds"><li><a class="find" href="https://intl.taobao.com/sk/_b.gcSZfA" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/angxun-27-4k-144hz-dual-mode-monitor"><img class="find-photo" src="img/angxun-27-4k-144hz-dual-mode-monitor-1Y0a-a.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Angxun 27&quot; 4K 144Hz Dual-Mode Monitor</span><span class="find-slip"><span class="find-sub">MV270QUM-NY0 · 1K 320Hz / 120Hz · Fast-IPS · Type-C · HDMI 2.1</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$173.95</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.acSZfG" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/ic-32-6k-60hz-ips-monitor-x326k"><img class="find-photo" src="img/ic-32-6k-60hz-ips-monitor-x326k-1gl9T0.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">IC 32&quot; 6K 60Hz IPS Monitor (X326K)</span><span class="find-slip"><span class="find-sub">218 PPI · DP 2.1 · Mac Designer External · Tan Ran Shu Ma Ke Ji</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$727.37</span></span></span></a></li></ul>
+      <ul class="finds"><li><a class="find" href="https://intl.taobao.com/sk/_b.gcSZfA" data-laptop="https://item.taobao.com/item.htm?id=854356715247&amp;skuId=6130882432164" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/angxun-27-4k-144hz-dual-mode-monitor"><img class="find-photo" src="img/angxun-27-4k-144hz-dual-mode-monitor-1Y0a-a.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Angxun 27&quot; 4K 144Hz Dual-Mode Monitor</span><span class="find-slip"><span class="find-sub">MV270QUM-NY0 · 1K 320Hz / 120Hz · Fast-IPS · Type-C · HDMI 2.1</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$173.95</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.acSZfG" data-laptop="https://item.taobao.com/item.htm?id=1002510159153&amp;skuId=6238415299363" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/ic-32-6k-60hz-ips-monitor-x326k"><img class="find-photo" src="img/ic-32-6k-60hz-ips-monitor-x326k-1gl9T0.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">IC 32&quot; 6K 60Hz IPS Monitor (X326K)</span><span class="find-slip"><span class="find-sub">218 PPI · DP 2.1 · Mac Designer External · Tan Ran Shu Ma Ke Ji</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$727.37</span></span></span></a></li></ul>
     </section>
 
     <section class="group" aria-labelledby="h-keyboards">
       <h2 id="h-keyboards">Keyboard builds</h2>
-      <ul class="finds"><li><a class="find" href="https://intl.taobao.com/sk/_b.tcTyCW" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/leobog-hi75c-pro"><img class="find-photo" src="img/leobog-hi75c-pro-1LRP8B.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Leobog Hi75C Pro</span><span class="find-slip"><span class="find-sub">Tri-mode aluminium kit · Prebuilt A$56.76 · Kit needs 81 switches</span><span class="leader" aria-hidden="true"></span><span class="find-price">from A$29.48</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.kcTyCH" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/cow-ranch-moa-keycaps"><img class="find-photo" src="img/cow-ranch-moa-keycaps-1gRMDa.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Cow Ranch MOA Keycaps</span><span class="find-slip"><span class="find-sub">PBT dye-sub · 60–108 keys · Pairs with Leobog Hi75C</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$16.86</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.NcTyzC" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/zuoya-gmk67"><img class="find-photo" src="img/zuoya-gmk67-1P1bIG.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">ZUOYA GMK67</span><span class="find-slip"><span class="find-sub">Tri-mode gasket kit · Knob · With switches A$64.69 (no keycaps)</span><span class="leader" aria-hidden="true"></span><span class="find-price">from A$57.59</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.ecTyto" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/matcha-xda-keycaps"><img class="find-photo" src="img/matcha-xda-keycaps-1vWNxl.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Matcha XDA Keycaps</span><span class="find-slip"><span class="find-sub">124-key PBT dye-sub · Fits 67 / 68 / 75 / 84 layouts</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$11.59</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.dcTzmo" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/vertex-v1-linear-switches"><img class="find-photo" src="img/vertex-v1-linear-switches-1rWrCw.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Vertex V1 Linear Switches</span><span class="find-slip"><span class="find-sub">62g · 5-pin · 70 pcs A$31.45 / 90 pcs A$40.24</span><span class="leader" aria-hidden="true"></span><span class="find-price">from A$31.45</span></span></span></a></li></ul>
+      <ul class="finds"><li><a class="find" href="https://intl.taobao.com/sk/_b.tcTyCW" data-laptop="https://detail.tmall.com/item.htm?id=1027899603427&amp;skuId=6054662265297" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/leobog-hi75c-pro"><img class="find-photo" src="img/leobog-hi75c-pro-1LRP8B.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Leobog Hi75C Pro</span><span class="find-slip"><span class="find-sub">Tri-mode aluminium kit · Prebuilt A$56.76 · Kit needs 81 switches</span><span class="leader" aria-hidden="true"></span><span class="find-price">from A$29.48</span></span></span></a><div class="versions" data-laptop-only hidden>
+  <a href="https://detail.tmall.com/item.htm?id=1027899603427&amp;skuId=6078417140874" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/leobog-hi75c-pro/full-set">Full set</a>
+  <a href="https://detail.tmall.com/item.htm?id=1027899603427&amp;skuId=6054662265297" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/leobog-hi75c-pro/keyboard-only">No switches or keycaps</a>
+</div>
+</li><li><a class="find" href="https://intl.taobao.com/sk/_b.kcTyCH" data-laptop="https://item.taobao.com/item.htm?id=969315659233&amp;skuId=5920056885773" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/cow-ranch-moa-keycaps"><img class="find-photo" src="img/cow-ranch-moa-keycaps-1gRMDa.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Cow Ranch MOA Keycaps</span><span class="find-slip"><span class="find-sub">PBT dye-sub · 60–108 keys · Pairs with Leobog Hi75C</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$16.86</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.NcTyzC" data-laptop="https://item.taobao.com/item.htm?id=693842351237&amp;skuId=4920360745000" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/zuoya-gmk67"><img class="find-photo" src="img/zuoya-gmk67-1P1bIG.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">ZUOYA GMK67</span><span class="find-slip"><span class="find-sub">Tri-mode gasket kit · Knob · With switches A$64.69 (no keycaps)</span><span class="leader" aria-hidden="true"></span><span class="find-price">from A$57.59</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.ecTyto" data-laptop="https://item.taobao.com/item.htm?id=677780616138&amp;skuId=4891329308398" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/matcha-xda-keycaps"><img class="find-photo" src="img/matcha-xda-keycaps-1vWNxl.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Matcha XDA Keycaps</span><span class="find-slip"><span class="find-sub">124-key PBT dye-sub · Fits 67 / 68 / 75 / 84 layouts</span><span class="leader" aria-hidden="true"></span><span class="find-price">A$11.59</span></span></span></a></li><li><a class="find" href="https://intl.taobao.com/sk/_b.dcTzmo" data-laptop="https://item.taobao.com/item.htm?id=782870848575" target="_blank" rel="noopener" data-goatcounter-click="tiktok/find/vertex-v1-linear-switches"><img class="find-photo" src="img/vertex-v1-linear-switches-1rWrCw.webp" width="56" height="56" alt="" decoding="async" loading="lazy"><span class="find-text"><span class="find-name">Vertex V1 Linear Switches</span><span class="find-slip"><span class="find-sub">62g · 5-pin · 70 pcs A$28.67 / 90 pcs A$36.86</span><span class="leader" aria-hidden="true"></span><span class="find-price">from A$28.67</span></span></span></a></li></ul>
     </section>
 
     <section class="group" aria-labelledby="h-more">
@@ -67,6 +132,46 @@
 
     <footer>Prices are Taobao listings converted to AUD and move with the exchange rate</footer>
   </main>
+
+  <script>
+    // Each item has two links: href (phone share link) and data-laptop (desktop page).
+    // Start on the visitor's device, then follow the switch.
+    const device = document.getElementById("device");
+    const links = [...document.querySelectorAll(".find")].map(a => ({ a, phone: a.href, laptop: a.dataset.laptop }));
+    const hints = {
+      phone: "Opens Taobao’s mobile page",
+      laptop: "Opens the full Taobao site, which may ask you to sign in",
+    };
+    function useDevice(name) {
+      device.querySelector(`[value="${name}"]`).checked = true;
+      for (const link of links) link.a.href = link[name];
+      for (const extra of document.querySelectorAll("[data-laptop-only]")) extra.hidden = name !== "laptop";
+      document.getElementById("device-hint").textContent = hints[name];
+    }
+    device.addEventListener("change", event => useDevice(event.target.value));
+    useDevice(matchMedia("(hover: hover) and (pointer: fine)").matches ? "laptop" : "phone");
+    device.hidden = false;
+
+    // Guides: put the chosen colour in the message to the seller
+    for (const ask of document.querySelectorAll(".ask")) {
+      const colour = ask.querySelector("select");
+      const copy = ask.querySelector("button");
+      const message = ask.querySelector(".ask-message");
+      const writeMessage = () => {
+        ask.querySelector(".ask-word").textContent = colour.value;
+        ask.querySelector(".ask-english").textContent = colour.selectedOptions[0].text.split(" (")[0].toLowerCase();
+        copy.textContent = "Copy message";
+      };
+      colour.addEventListener("change", writeMessage);
+      writeMessage();
+      copy.addEventListener("click", async () => {
+        // Select it first, so it can still be copied by hand if the browser blocks copying
+        getSelection().selectAllChildren(message);
+        await navigator.clipboard.writeText(message.textContent);
+        copy.textContent = "Copied";
+      });
+    }
+  </script>
 
   <!-- [GOATCOUNTER_CODE]: sign up at goatcounter.com, then uncomment and put your code in the URL
   <script data-goatcounter="https://[GOATCOUNTER_CODE].goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

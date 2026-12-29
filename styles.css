@@ -164,6 +164,63 @@ h1 {
   text-align: center;
 }
 
+/* Phone / laptop switch */
+
+.device { min-width: 0; margin: 32px 0 0; padding: 0; border: 0; }
+
+.device legend {
+  margin-bottom: 8px;
+  padding: 0 4px;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.device-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--raised);
+  box-shadow: inset 0 0 0 1.5px var(--accent);
+}
+
+.device label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  border-radius: 8px;
+  font-size: 15px;
+  color: var(--text-2);
+  cursor: pointer;
+  transition: background-color 150ms var(--ease), color 150ms var(--ease);
+}
+
+.device label:hover { color: var(--text); }
+
+.device label:has(:checked) {
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 500;
+}
+
+.device label:has(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.device input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+
+.device-hint {
+  margin: 8px 0 0;
+  padding: 0 4px;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-3);
+}
+
 /* Find lists */
 
 .group { margin-top: 32px; }
@@ -253,6 +310,85 @@ h2 {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
+
+/* Direct links to each version of an item, laptop only */
+
+.versions { display: flex; gap: 8px; padding: 0 8px 8px 76px; }
+.versions[hidden] { display: none; }
+
+.versions a {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px var(--line);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  text-align: center;
+  transition: background-color 150ms var(--ease);
+}
+
+.versions a:hover { background: var(--raised); }
+
+/* Buying guide under an item */
+
+.guide { padding: 0 8px; font-size: 14px; line-height: 20px; color: var(--text-2); }
+.guide b { font-weight: 500; color: var(--text); }
+.guide p { margin: 0 0 12px; }
+
+.guide summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  font-weight: 500;
+  color: var(--text);
+  cursor: pointer;
+  list-style: none;
+}
+
+.guide summary::-webkit-details-marker { display: none; }
+
+.guide summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  margin: 0 8px 4px;
+  border: solid var(--text-3);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+
+.guide[open] summary::after { margin-bottom: -4px; transform: rotate(225deg); }
+
+.zh { color: var(--text); overflow-wrap: anywhere; }
+
+.picks { list-style: none; margin: 0 0 12px; padding: 0; }
+.picks li { padding: 8px 0; }
+.picks b, .picks .zh { display: block; }
+.picks .zh { margin-top: 4px; }
+
+.ask { margin-bottom: 12px; padding: 12px; border-radius: 8px; background: var(--raised); }
+.ask label { display: block; }
+.ask select { display: block; margin-top: 4px; }
+
+.ask select, .ask button {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+  font: 400 16px/1.5 var(--font);
+}
+
+.ask button { font-weight: 500; cursor: pointer; }
+.guide .ask-message { margin: 12px 0 4px; font-size: 15px; line-height: 24px; color: var(--text); }
 
 /* Social links */
 

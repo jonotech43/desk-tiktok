@@ -16,6 +16,8 @@
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-sheet" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M3 15h18M9 9v12M15 9v12"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><rect width="16" height="11" x="4" y="5" rx="2"/><path d="M2 20h20"/></symbol>
     <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></symbol>
   </svg>
 
@@ -36,6 +38,16 @@
       </a>
       <p class="sheet-meta">{{sheet_count}} items · prices in AUD · updated {{updated}}</p>
     </section>
+
+    <!-- Shown by the script at the bottom. Without JavaScript the links stay on phone -->
+    <fieldset class="device" id="device" hidden>
+      <legend>Open item links on</legend>
+      <div class="device-options">
+        <label><input type="radio" name="device" value="phone" autocomplete="off" checked><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Phone</label>
+        <label><input type="radio" name="device" value="laptop" autocomplete="off"><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg>Laptop</label>
+      </div>
+      <p class="device-hint" id="device-hint" aria-live="polite"></p>
+    </fieldset>
 
     <section class="group" aria-labelledby="h-stands">
       <h2 id="h-stands">Laptop stands</h2>
@@ -67,6 +79,46 @@
 
     <footer>Prices are Taobao listings converted to AUD and move with the exchange rate</footer>
   </main>
+
+  <script>
+    // Each item has two links: href (phone share link) and data-laptop (desktop page).
+    // Start on the visitor's device, then follow the switch.
+    const device = document.getElementById("device");
+    const links = [...document.querySelectorAll(".find")].map(a => ({ a, phone: a.href, laptop: a.dataset.laptop }));
+    const hints = {
+      phone: "Opens Taobao’s mobile page",
+      laptop: "Opens the full Taobao site, which may ask you to sign in",
+    };
+    function useDevice(name) {
+      device.querySelector(`[value="${name}"]`).checked = true;
+      for (const link of links) link.a.href = link[name];
+      for (const extra of document.querySelectorAll("[data-laptop-only]")) extra.hidden = name !== "laptop";
+      document.getElementById("device-hint").textContent = hints[name];
+    }
+    device.addEventListener("change", event => useDevice(event.target.value));
+    useDevice(matchMedia("(hover: hover) and (pointer: fine)").matches ? "laptop" : "phone");
+    device.hidden = false;
+
+    // Guides: put the chosen colour in the message to the seller
+    for (const ask of document.querySelectorAll(".ask")) {
+      const colour = ask.querySelector("select");
+      const copy = ask.querySelector("button");
+      const message = ask.querySelector(".ask-message");
+      const writeMessage = () => {
+        ask.querySelector(".ask-word").textContent = colour.value;
+        ask.querySelector(".ask-english").textContent = colour.selectedOptions[0].text.split(" (")[0].toLowerCase();
+        copy.textContent = "Copy message";
+      };
+      colour.addEventListener("change", writeMessage);
+      writeMessage();
+      copy.addEventListener("click", async () => {
+        // Select it first, so it can still be copied by hand if the browser blocks copying
+        getSelection().selectAllChildren(message);
+        await navigator.clipboard.writeText(message.textContent);
+        copy.textContent = "Copied";
+      });
+    }
+  </script>
 
   <!-- [GOATCOUNTER_CODE]: sign up at goatcounter.com, then uncomment and put your code in the URL
   <script data-goatcounter="https://[GOATCOUNTER_CODE].goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
